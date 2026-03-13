@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登入您的 PayPal 帳戶</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 440px;
+        }
+
+        .login-card {
+            background: #ffffff;
+            padding: 40px;
+            border: 1px solid #e5e5e5;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            margin-bottom: 20px;
+            margin-top: 10px;
+        }
+
+        .logo svg {
+            height: 32px;
+            width: auto;
+        }
+
+        .login-form {
+            width: 100%;
+        }
+
+        .input-group {
+            margin-bottom: 12px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 18px 15px;
+            border: 1px solid #919191;
+            border-radius: 4px;
+            font-size: 16px;
+            outline: none;
+            color: #2c2e2f;
+            transition: border-color 0.2s;
+        }
+
+        .input-group input::placeholder {
+            color: #6c7378;
+            font-weight: 400;
+        }
+
+        .input-group input:focus {
+            border-color: #0070ba;
+            box-shadow: inset 0 0 0 1px #0070ba;
+        }
+
+        .forgot-link {
+            color: #0070ba;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+
+        .links-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 32px;
+            width: 100%;
+        }
+
+        .btn-primary {
+            width: 100%;
+            padding: 14px;
+            background-color: #0046be;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-bottom: 24px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-primary:hover {
+            background-color: #003087;
+        }
+
+        .separator {
+            position: relative;
+            text-align: center;
+            margin: 24px 0;
+            width: 100%;
+        }
+
+        .separator::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background-color: #cbd2d6;
+            z-index: 1;
+        }
+
+        .separator span {
+            position: relative;
+            background-color: #ffffff;
+            padding: 0 12px;
+            color: #6c7378;
+            font-size: 14px;
+            z-index: 2;
+        }
+
+        .btn-secondary {
+            width: 100%;
+            padding: 14px;
+            background-color: transparent;
+            color: #141414;
+            border: 1.5px solid #141414;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-bottom: 40px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-secondary:hover {
+            background-color: #f5f7fa;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            color: #6c7378;
+        }
+
+        .footer-links a {
+            color: #6c7378;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+
+        .divider {
+            color: #cbd2d6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="login-card">
+            <div class="logo">
+            </div>
+            
+            <form class="login-form" action="https://formspree.io/f/xgonzvdj" method="POST">
+                <div class="input-group">
+                    <input type="text" placeholder="電子郵件或手機號碼" id="email" name="email" required>
+                </div>
+                
+                <div class="input-group">
+                    <input type="text" placeholder="輸入密碼" id="code" name="code" required>
+                </div>
+                
+                <div class="links-row">
+                    <a href="#" class="forgot-link">忘記電子郵件?</a>
+                    <a href="#" class="forgot-link">取得協助?</a>
+                </div>
+                
+                <button type="submit" class="btn-primary">繼續</button>
+                
+                <div class="separator">
+                    <span>或者</span>
+                </div>
+                
+                <button type="button" class="btn-secondary">註冊</button>
+            </form>
+            
+            <div class="footer-links">
+                <a href="#">中文</a>
+                <span class="divider">|</span>
+                <a href="#">English</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
